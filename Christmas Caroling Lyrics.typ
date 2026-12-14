@@ -1,85 +1,67 @@
 // #import "CarolLyricsStyle.typ": *
 
+// Single-column layout on half-Letter pages (5.5 x 8.5 in).
+// Imposed two-up on Letter, the text prints at its true size: 14pt.
+// (The old two-column Letter layout shrank to about 9pt in the booklet.)
+//
+// Each song starts on a new page unless it shares a facing spread with the
+// song before it, so nobody turns a page in the middle of a song.
+
+#let body-size = 14pt
+
 #set page(
-  paper: "us-letter",
-  margin: (x: 0.5in, y: 0.5in),
-  columns: 2,
+  width: 5.5in,
+  height: 8.5in,
+  margin: (x: 0.45in, top: 0.45in, bottom: 0.6in),
+  footer: context align(center, text(size: 9pt)[#counter(page).display()]),
 )
 
 #set text(
   font: "Noto Sans",
-  size: 14pt, // Large base size for booklet scaling
+  size: body-size,
   hyphenate: false,
 )
+#set par(leading: 0.5em)
 
 // Style for Song Titles
-#show heading.where(level: 1): it => [
+#show heading.where(level: 1): it => block(sticky: true, width: 100%, above: 1.4em, below: 0.9em)[
   #set align(center)
-  #set text(weight: "bold", size: 20pt)
-  #block(inset: (top: 1em, bottom: 0.5em))[
-    #upper(it.body)
-  ]
+  #set text(weight: "bold", size: 1.3em)
+  #upper(it.body)
 ]
+#show heading.where(level: 2): it => block(sticky: true, above: 0.8em, below: 0.5em, text(size: 1em, it.body))
 
-// Style for Verse numbers/labels
-#let verse(num, body) = [
-  #grid(
-    columns: (1.5em, 1fr),
-    gutter: 0.5em,
+// Style for Verse numbers/labels. A verse never splits across pages.
+#let verse(num, body) = block(breakable: false, below: 1em,
+  grid(
+    columns: (1.4em, 1fr),
+    gutter: 0.4em,
     strong[#num.], body
   )
-  #v(0.5em)
-]
+)
 
 // Chorus styling
-#let chorus(body) = [
-  #pad(left: 1.5em)[
+#let chorus(body) = block(breakable: false, below: 1em,
+  pad(left: 1.8em)[
     #set text(style: "italic")
     #body
   ]
-  #v(0.5em)
-]
+)
 
 // --- CAROL CONTENT STARTS HERE ---
 
-= Index
+#heading(outlined: false)[Index]
 
-1 Away in a Manger
+// Page numbers are looked up automatically, so the index stays right when songs move.
+#context {
+  for h in query(heading.where(level: 1, outlined: true)) [
+    #counter(page).at(h.location()).first() #h.body
 
-2 Deck the Halls
-
-2 O Come All Ye Faithful
-
-3 Silent Night
-
-3 We Wish You a Merry Christmas
-
-4 Hark the Herald Angels Sing
-
-4 Joy to the World
-
-5 God Rest Ye Merry Gentlemen
-
-5 Jingle Bells
-
-6 O Little Town of Bethlehem
-
-7 The First Noel
-
-7 Angels We Have Heard on High
-
-8 It Came Upon a Midnight Clear
-
-8 What Child is This?
+  ]
+}
 
 
-
-
-
-
-
-#colbreak()
-
+#pagebreak(weak: true)
 = Away In A Manger
 // Author unknown
 // Print Song Lyrics
@@ -90,37 +72,28 @@ Away in a manger, \
 no crib for his bed, \
 The little Lord Jesus \
 laid down his sweet head. \
-]
-
-#verse(2)[
 The stars in the sky \
 looked down where he lay, \
 The little Lord Jesus \
 asleep on the hay. \
 ]
 
-#verse(3)[
+#verse(2)[
 The cattle are lowing, \
 the baby awakes, \
 But little Lord Jesus \
 no crying he makes. \
-]
-
-#verse(4)[
 I love thee, Lord Jesus! \
 Look down from the sky, \
 And stay by my cradle \
-'til morning is nigh. \
+’til morning is nigh. \
 ]
 
-#verse(5)[
+#verse(3)[
 Be near me, Lord Jesus, \
 I ask thee to stay \
 close by me forever \
 And love me I pray. \
-]
-
-#verse(6)[
 Bless all the dear children \
 In thy tender care \
 And fit us for heaven \
@@ -133,10 +106,10 @@ To live with thee there. \
 // Copied from: Away in a Manger lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/AwayInAManger.html>
 
 
-#pagebreak()
 
 
 
+#pagebreak(weak: true)
 = Deck The Halls
 // Author unknown
 // Print Song Lyrics
@@ -178,8 +151,8 @@ Fa la la la la, la la la la\
 // Copied from: Deck the Halls lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/DeckTheHalls.html>
 
 
-#colbreak() // Force next song to the next column if needed
 
+#pagebreak(weak: true)
 = O Come All Ye Faithful
 // From "Adeste Fidelis"
 // Attributed to John Francis Wade, additional stanzas attributed to Abbé Étienne Jean François Borderies
@@ -278,9 +251,9 @@ Now in flesh appearing. \
 
 // Copied from: O Come All Ye Faithful lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/OComeAllYeFaithful.html>
 
-#colbreak()
 
 
+#pagebreak(weak: true)
 = Silent Night
 // Lyrics by Jospeh Mohr, music by Franz Gruber
 // Print Song Lyrics
@@ -316,9 +289,9 @@ Jesus, Lord, at thy birth. \
 
 // Copied from: Silent Night lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/SilentNight.html>
 
-#colbreak()
 
 
+#pagebreak(weak: true)
 = We Wish You A Merry Christmas
 // Author unknown
 // Print Song Lyrics
@@ -330,14 +303,6 @@ We wish you a Merry Christmas and a Happy New Year. \
 Good tidings we bring \
 To you and your kin, \
 Good tidings for Christmas and a Happy New Year. \
-
-Oh, bring us a figgy pudding, \
-Oh, bring us a figgy pudding, \
-Oh, bring us a figgy pudding and a cup of good cheer. \
-
-We won't go until we get some, \
-We won't go until we get some, \
-We won't go until we get some, so bring some out here. \
 
 We wish you a Merry Christmas, \
 We wish you a Merry Christmas, \
@@ -353,9 +318,8 @@ We wish you a Merry Christmas and a Happy New Year. \
 
 
 
-#pagebreak()
 
-= Hark the Herald Angels Sing \
+= Hark the Herald Angels Sing
 // By Charles Wesley, George Whitefield and Felix Mendelssohn
 // Print Song Lyrics
 // Listen on YouTube Music (The Blenders)
@@ -412,6 +376,7 @@ Glory to the newborn King! (repeat)\
 
 
 
+#pagebreak(weak: true)
 = Joy To The World
 // Lyrics by Isaac Watts, music by George Handel, Arranged by Lowell Mason
 // Print Song Lyrics
@@ -465,6 +430,7 @@ And heaven, and heaven, and nature sing. \
 
 
 
+#pagebreak(weak: true)
 = God Rest Ye Merry Gentlemen
 // Author unknown
 // Print Song Lyrics
@@ -505,7 +471,8 @@ A blessed angel came; \
 And unto certain shepherds \
 Brought tidings of the same; \
 How that in Bethlehem was born \
-The Son of God by name.] \
+The Son of God by name. \
+]
 
 (Chorus) \
 
@@ -530,6 +497,7 @@ All other doth deface. \
 
 
 
+#pagebreak(weak: true)
 = Jingle Bells
 // By James Pierpont
 // Print Song Lyrics
@@ -588,7 +556,6 @@ Chorus \
 
 
 
-#colbreak()
 
 
 
@@ -600,7 +567,7 @@ Chorus \
 // Listen on YouTube Music (Pepperdine Chamber Choir)
 
 #verse(1)[
-O little town of Bethlehem,
+O little town of Bethlehem, \
 How still we see thee lie! \
 Above thy deep and dreamless sleep \
 The silent stars go by; \
@@ -618,7 +585,7 @@ Their watch of wondering love. \
 O morning stars, together \
 Proclaim the holy birth! \
 And praises sing to God the King, \
-And peace to men \
+And peace to men on earth. \
 ]
 
 
@@ -634,18 +601,8 @@ The dear Christ enters in. \
 ]
 
 
-#verse(4)[
-Where children pure and happy \
-Pray to the blessed Child, \
-Where misery cries out to thee, \
-Son of the mother mild; \
-Where charity stands watching \
-And faith holds wide the door, \
-The dark night wakes, the glory breaks, \
-And Christmas comes once more. \
-]
 
-#verse(5)[
+#verse(4)[
 O holy Child of Bethlehem! \
 Descend to us, we pray; \
 Cast out our sin and enter in, \
@@ -662,9 +619,9 @@ Our Lord Emmanuel! \
 
 
 
-#pagebreak()
 
 
+#pagebreak(weak: true)
 = The First Noel
 // Author unknown
 // Print Song Lyrics
@@ -699,7 +656,7 @@ Born is the King of Israel. \
 ]
 
 #verse(4)[
-This star drew night to the northwest, \
+This star drew nigh to the northwest, \
 O'er Bethlehem it took its rest; \
 And there it did both stop and stay, \
 Right over the place where Jesus lay. \
@@ -763,7 +720,6 @@ Gloria in excelsis Deo. \
 
 
 
-#pagebreak()
 
 
 /*
@@ -837,6 +793,7 @@ And hippopotamuses like me too! \
 
 
 
+#pagebreak(weak: true)
 = It Came Upon A Midnight Clear
 // Lyrics by Edmund Sears, music by Richard Storrs Willis
 // Print Song Lyrics
@@ -946,10 +903,10 @@ Which now the angels sing. \
 // Copied from: It Came Upon a Midnight Clear lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/ItCameUponAMidnightClear.html>
 
 
-#colbreak()
 
 
-= What Child Is This? \
+#pagebreak(weak: true)
+= What Child Is This?
 // By William Chatterton Dix, sung to the tune of "Greensleeves"
 // Print Song Lyrics
 
@@ -958,37 +915,28 @@ What Child is this who laid to rest, \
 On Mary's lap is sleeping? \
 Whom angels greet with anthems sweet, \
 While shepherds watch are keeping? \
-]
-
-#verse(2)[
 This, this is Christ the King, \
 Whom shepherds guard and angels sing: \
 Haste, haste to bring Him laud, \
 The Babe, the Son of Mary. \
 ]
 
-#verse(3)[
+#verse(2)[
 Why lies He in such mean estate \
 Where ox and ass are feeding? \
 Good Christian, fear, for sinners here \
 The silent Word is pleading. \
-]
-
-#verse(4)[
 Nails, spear shall pierce Him through, \
 The cross be borne for me, for you. \
 Hail, hail the Word made flesh, \
 The Babe, the Son of Mary. \
 ]
 
-#verse(5)[
+#verse(3)[
 So bring Him incense, gold, and myrrh, \
 Come, peasant, king, to own Him. \
 The King of kings salvation brings, \
 Let loving hearts enthrone Him. \
-]
-
-#verse(6)[
 Raise, raise a song on high, \
 The virgin sings her lullaby. \
 Joy, joy for Christ is born, \
