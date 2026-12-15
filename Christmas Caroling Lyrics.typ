@@ -4,8 +4,9 @@
 // Imposed two-up on Letter, the text prints at its true size: 14pt.
 // (The old two-column Letter layout shrank to about 9pt in the booklet.)
 //
-// Each song starts on a new page (Hark shares with We Wish You). Two-page
-// songs start on a left page, so nobody turns a page in the middle of a song.
+// Each song starts on a new page, except Hark (follows We Wish You) and
+// O Little Town (follows Jingle Bells). Songs that run onto a second page
+// start on a left page, so nobody turns a page in the middle of a song.
 
 #let body-size = 14pt
 
@@ -432,62 +433,51 @@ And wonders, wonders, of His love. \
 
 
 #pagebreak(weak: true)
-= Jingle Bells
-// By James Pierpont
+= The First Noel
+// Author unknown
 // Print Song Lyrics
+// Listen on YouTube Music (Pepperdine Chamber Choir)
 
 #verse(1)[
-Dashing through the snow, in a one-horse open sleigh \
-Over the fields we go, laughing all the way; \
-Bells on bob-tail ring, making spirits bright \
-What fun it is to ride and sing a sleighing song tonight \
+The first Noel, the angel did say, \
+Was to certain poor shepherds in fields as they lay; \
+In fields where they lay keeping their sheep, \
+On a cold winter's night that was so deep. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
 ]
 
-== Chorus
-#chorus[
-Jingle bells, jingle bells, jingle all the way!\
-O what fun it is to ride in a one-horse open sleigh!\
-Jingle bells, jingle bells, jingle all the way!\
-O what fun it is to ride in a one-horse open sleigh!\
+
+#verse(2)[
+They looked up and saw a star \
+Shining in the East, beyond them far; \
+And to the earth it gave great light, \
+And so it continued both day and night. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
 ]
 
-/*
-#verse(1)[
-A day or two ago, I thought I'd take a ride \
-And soon Miss Fanny Bright, was seated by my side; \
-The horse was lean and lank, misfortune seemed his lot; \
-He got into a drifted bank and there we got upsot \
+#verse(3)[
+And by the light of that same star, \
+Three wise men came from country far; \
+To seek for a King was their intent, \
+And to follow the star wherever it went. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
 ]
 
-Chorus \
-
-#verse(1)[
-A day or two ago, the story I must tell \
-I went out on the snow, and on my back I fell; \
-A gent was riding by, in a one-horse open sleigh \
-He laughed as there I laid but quickly drove away \
+#verse(5)[
+Then entered in those wise men three, \
+Full reverently upon their knee; \
+And offered there in his presence, \
+Their gold, and myrrh, and frankincense. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
 ]
-
-Chorus \
-
-#verse(1)[
-Now the ground is white, go it while you're young \
-Take the girls tonight, and sing this sleighing song; \
-Just get a bob-tailed bay, two-forty as his speed \
-Hitch him to an open sleigh and crack! you'll take the lead \
-]
-
-Chorus \
-*/
-
 
 // *  *  *
 
-// Copied from: Jingle Bells lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/JingleBells.html>
-
-
-
-
+// Copied from: The First Noel lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/TheFirstNoel.html> on earth.
 
 
 
@@ -573,6 +563,68 @@ All other doth deface. \
 
 
 #pagebreak(weak: true)
+= Jingle Bells
+// By James Pierpont
+// Print Song Lyrics
+
+#verse(1)[
+Dashing through the snow, in a one-horse open sleigh \
+Over the fields we go, laughing all the way; \
+Bells on bob-tail ring, making spirits bright \
+What fun it is to ride and sing a sleighing song tonight \
+]
+
+== Chorus
+#chorus[
+Jingle bells, jingle bells, jingle all the way!\
+O what fun it is to ride in a one-horse open sleigh!\
+Jingle bells, jingle bells, jingle all the way!\
+O what fun it is to ride in a one-horse open sleigh!\
+]
+
+/*
+#verse(1)[
+A day or two ago, I thought I'd take a ride \
+And soon Miss Fanny Bright, was seated by my side; \
+The horse was lean and lank, misfortune seemed his lot; \
+He got into a drifted bank and there we got upsot \
+]
+
+Chorus \
+
+#verse(1)[
+A day or two ago, the story I must tell \
+I went out on the snow, and on my back I fell; \
+A gent was riding by, in a one-horse open sleigh \
+He laughed as there I laid but quickly drove away \
+]
+
+Chorus \
+
+#verse(1)[
+Now the ground is white, go it while you're young \
+Take the girls tonight, and sing this sleighing song; \
+Just get a bob-tailed bay, two-forty as his speed \
+Hitch him to an open sleigh and crack! you'll take the lead \
+]
+
+Chorus \
+*/
+
+
+// *  *  *
+
+// Copied from: Jingle Bells lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/JingleBells.html>
+
+
+
+
+
+
+
+
+
+
 = O Little Town Of Bethlehem
 // Lyrics by Phillips Brooks, music by Lewis RednerThe First Noel
 // Author unknown
@@ -602,7 +654,6 @@ And peace to men on earth. \
 ]
 
 
-#pagebreak() // facing page
 #verse(3)[
 How silently, how silently, \
 The wondrous gift is given! \
@@ -630,68 +681,6 @@ Our Lord Emmanuel! \
 // *  *  *
 
 // Copied from: O Little Town of Bethlehem lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/OLittleTownOfBethlehem.html>
-
-
-
-
-
-#pagebreak(weak: true)
-= The First Noel
-// Author unknown
-// Print Song Lyrics
-// Listen on YouTube Music (Pepperdine Chamber Choir)
-
-#verse(1)[
-The first Noel, the angel did say, \
-Was to certain poor shepherds in fields as they lay; \
-In fields where they lay keeping their sheep, \
-On a cold winter's night that was so deep. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-
-#verse(2)[
-They looked up and saw a star \
-Shining in the East, beyond them far; \
-And to the earth it gave great light, \
-And so it continued both day and night. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#verse(3)[
-And by the light of that same star, \
-Three wise men came from country far; \
-To seek for a King was their intent, \
-And to follow the star wherever it went. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#pagebreak() // facing page
-#verse(4)[
-This star drew nigh to the northwest, \
-O'er Bethlehem it took its rest; \
-And there it did both stop and stay, \
-Right over the place where Jesus lay. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#verse(5)[
-Then entered in those wise men three, \
-Full reverently upon their knee; \
-And offered there in his presence, \
-Their gold, and myrrh, and frankincense. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-// *  *  *
-
-// Copied from: The First Noel lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/TheFirstNoel.html> on earth.
-
 
 
 
@@ -819,58 +808,6 @@ And hippopotamuses like me too! \
 
 
 #pagebreak(weak: true)
-= What Child Is This?
-// By William Chatterton Dix, sung to the tune of "Greensleeves"
-// Print Song Lyrics
-
-#verse(1)[
-What Child is this who laid to rest, \
-On Mary's lap is sleeping? \
-Whom angels greet with anthems sweet, \
-While shepherds watch are keeping? \
-This, this is Christ the King, \
-Whom shepherds guard and angels sing: \
-Haste, haste to bring Him laud, \
-The Babe, the Son of Mary. \
-]
-
-#verse(2)[
-Why lies He in such mean estate \
-Where ox and ass are feeding? \
-Good Christians, fear, for sinners here \
-The silent Word is pleading. \
-Nails, spear shall pierce Him through, \
-The cross be borne for me, for you. \
-Hail, hail the Word made flesh, \
-The Babe, the Son of Mary. \
-]
-
-#verse(3)[
-So bring Him incense, gold, and myrrh, \
-Come, peasant, king, to own Him. \
-The King of kings salvation brings, \
-Let loving hearts enthrone Him. \
-Raise, raise a song on high, \
-The virgin sings her lullaby. \
-Joy, joy for Christ is born, \
-The Babe, the Son of Mary. \
-]
-
-// *  *  *
-
-// Copied from: What Child Is This lyrics and   music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/WhatChildIsThis.html>
-
-
-
-
-
-
-
-
-
-
-
-#pagebreak(weak: true)
 = It Came Upon A Midnight Clear
 // Lyrics by Edmund Sears, music by Richard Storrs Willis
 // Print Song Lyrics
@@ -896,18 +833,6 @@ Above its sad and lowly plains, \
 They bend on hovering wing, \
 And ever o'er its Babel sounds \
 The blessed angels sing. \
-]
-
-#pagebreak() // facing page
-#verse(3)[
-And ye, beneath life's crushing load, \
-Whose forms are bending low, \
-Who toil along the climbing way \
-With painful steps and slow, \
-Look now! for glad and golden hours \
-Come swiftly on the wing. \
-O rest beside the weary road, \
-And hear the angels sing. \
 ]
 
 #verse(4)[
@@ -991,6 +916,58 @@ Which now the angels sing. \
 // *  *  *
 
 // Copied from: It Came Upon a Midnight Clear lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/ItCameUponAMidnightClear.html>
+
+
+
+
+#pagebreak(weak: true)
+= What Child Is This?
+// By William Chatterton Dix, sung to the tune of "Greensleeves"
+// Print Song Lyrics
+
+#verse(1)[
+What Child is this who laid to rest, \
+On Mary's lap is sleeping? \
+Whom angels greet with anthems sweet, \
+While shepherds watch are keeping? \
+This, this is Christ the King, \
+Whom shepherds guard and angels sing: \
+Haste, haste to bring Him laud, \
+The Babe, the Son of Mary. \
+]
+
+#verse(2)[
+Why lies He in such mean estate \
+Where ox and ass are feeding? \
+Good Christians, fear, for sinners here \
+The silent Word is pleading. \
+Nails, spear shall pierce Him through, \
+The cross be borne for me, for you. \
+Hail, hail the Word made flesh, \
+The Babe, the Son of Mary. \
+]
+
+#verse(3)[
+So bring Him incense, gold, and myrrh, \
+Come, peasant, king, to own Him. \
+The King of kings salvation brings, \
+Let loving hearts enthrone Him. \
+Raise, raise a song on high, \
+The virgin sings her lullaby. \
+Joy, joy for Christ is born, \
+The Babe, the Son of Mary. \
+]
+
+// *  *  *
+
+// Copied from: What Child Is This lyrics and   music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/WhatChildIsThis.html>
+
+
+
+
+
+
+
 
 
 
