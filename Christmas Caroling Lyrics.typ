@@ -4,8 +4,9 @@
 // Imposed two-up on Letter, the text prints at its true size: 14pt.
 // (The old two-column Letter layout shrank to about 9pt in the booklet.)
 //
-// Each song starts on a new page unless it shares a facing spread with the
-// song before it, so nobody turns a page in the middle of a song.
+// Each song starts on a new page, except Hark (follows We Wish You) and
+// O Little Town (follows Jingle Bells). Songs that run onto a second page
+// start on a left page, so nobody turns a page in the middle of a song.
 
 #let body-size = 14pt
 
@@ -331,7 +332,7 @@ Peace on earth and mercy mild, \
 God and sinners reconciled! \
 Joyful, all ye nations rise, \
 Join the triumph of the skies, \
-With Angelic host proclaim, \
+With the angelic host proclaim, \
 Christ is born in Bethlehem! \
 Hark, the herald Angels sing, \
 Glory to the newborn King! \
@@ -340,11 +341,11 @@ Glory to the newborn King! \
 #verse(2)[
 Christ, by highest Heav'n adored, \
 Christ, the everlasting Lord! \
-In a manger, born a King, \
-While adoring Angels sing, \
-Of peace on earth, to man goodwill, \
-May their tremblings all be still, \
-Christ, on earth has come to dwell, \
+Late in time behold Him come, \
+Offspring of the Virgin's womb. \
+Veiled in flesh the Godhead see; \
+Hail th'incarnate Deity, \
+Pleased as man with men to dwell, \
 Jesus, our Emmanuel! \
 Hark, the herald Angels sing, \
 Glory to the newborn King! \
@@ -352,8 +353,8 @@ Glory to the newborn King! \
 
 #verse(3)[
 Hail the Heav'n-born Prince of peace, \
-Hail the Son of Righteousness! \
-Life and light to all, He brings, \
+Hail the Sun of Righteousness! \
+Light and life to all He brings, \
 Risen with healing in His wings! \
 Mild, He lays His glory by, \
 Born that man no more may die, \
@@ -392,7 +393,7 @@ And heaven, and heaven, and nature sing. \
 ]
 
 #verse(2)[
-Joy to the world, the Savior reigns, \
+Joy to the earth, the Savior reigns, \
 Let all their songs employ, \
 While fields and floods, rocks, hills and plains, \
 Repeat the sounding joy, \
@@ -401,6 +402,15 @@ Repeat, repeat the sounding joy. \
 ]
 
 #verse(3)[
+No more let sins and sorrows grow, \
+Nor thorns infest the ground; \
+He comes to make His blessings flow \
+Far as the curse is found, \
+Far as the curse is found, \
+Far as, far as the curse is found. \
+]
+
+#verse(4)[
 He rules the world with truth and grace, \
 And makes the nations prove, \
 The glories of His righteousness, \
@@ -409,14 +419,6 @@ And wonders of His love, \
 And wonders, wonders, of His love. \
 ]
 
-#verse(4)[
-Joy to the world, the Lord is come, \
-Let Earth receive her King, \
-Let every heart prepare Him room, \
-And heaven and nature sing, \
-And heaven and nature sing, \
-And heaven, and heaven, and nature sing. \
-]
 
 
 // *  *  *
@@ -424,6 +426,58 @@ And heaven, and heaven, and nature sing. \
 
 // Copied from: Joy To the World lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/JoyToTheWorld.html>
 
+
+
+
+
+
+
+#pagebreak(weak: true)
+= The First Noel
+// Author unknown
+// Print Song Lyrics
+// Listen on YouTube Music (Pepperdine Chamber Choir)
+
+#verse(1)[
+The first Noel, the angel did say, \
+Was to certain poor shepherds in fields as they lay; \
+In fields where they lay keeping their sheep, \
+On a cold winter's night that was so deep. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
+]
+
+
+#verse(2)[
+They looked up and saw a star \
+Shining in the East, beyond them far; \
+And to the earth it gave great light, \
+And so it continued both day and night. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
+]
+
+#verse(3)[
+And by the light of that same star, \
+Three wise men came from country far; \
+To seek for a King was their intent, \
+And to follow the star wherever it went. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
+]
+
+#verse(5)[
+Then entered in those wise men three, \
+Full reverently upon their knee; \
+And offered there in his presence, \
+Their gold, and myrrh, and frankincense. \
+Noel, Noel, Noel, Noel, \
+Born is the King of Israel. \
+]
+
+// *  *  *
+
+// Copied from: The First Noel lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/TheFirstNoel.html> on earth.
 
 
 
@@ -476,8 +530,19 @@ The Son of God by name. \
 
 (Chorus) \
 
-
+#pagebreak() // facing page
 #verse(3)[
+"Fear not," then said the angel, \
+"Let nothing you affright; \
+This day is born a Savior \
+Of a pure virgin bright, \
+To free all those who trust in Him \
+From Satan's power and might." \
+]
+
+(Chorus) \
+
+#verse(4)[
 Now to the Lord sing praises, \
 All you within this place, \
 And with true love and brotherhood \
@@ -590,7 +655,7 @@ And peace to men on earth. \
 
 
 #verse(3)[
-How silently, oh how silently, \
+How silently, how silently, \
 The wondrous gift is given! \
 So God imparts to human hearts \
 The blessings of his heaven. \
@@ -622,66 +687,6 @@ Our Lord Emmanuel! \
 
 
 #pagebreak(weak: true)
-= The First Noel
-// Author unknown
-// Print Song Lyrics
-// Listen on YouTube Music (Pepperdine Chamber Choir)
-
-#verse(1)[
-The first Noel, the angels did say, \
-Was to certain poor shepherds in fields as they lay; \
-In fields where they lay keeping their sheep, \
-On a cold winter's night that was so deep. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-
-#verse(2)[
-For all to see there was a star \
-Shining in the East, beyond them far; \
-And to the earth it gave great light, \
-And so it continued both day and night. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#verse(3)[
-And by the light of that same star, \
-Three wise men came from country far; \
-To seek for a King was their intent, \
-And to follow the star wherever it went. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#verse(4)[
-This star drew nigh to the northwest, \
-O'er Bethlehem it took its rest; \
-And there it did both stop and stay, \
-Right over the place where Jesus lay. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-#verse(5)[
-Then entered in those wise men three, \
-Full reverently upon their knee; \
-And offered there in his presence, \
-Their gold, and myrrh, and frankincense. \
-Noel, Noel, Noel, Noel, \
-Born is the King of Israel. \
-]
-
-// *  *  *
-
-// Copied from: The First Noel lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/TheFirstNoel.html> on earth.
-
-
-
-
-
-
 = Angels We Have Heard On High
 // Author unknown
 // Print Song Lyrics
@@ -710,6 +715,15 @@ Come to Bethlehem and see \
 Him whose birth the angels sing; \
 Come, adore on bended knee \
 Christ the Lord, the newborn King. \
+Gloria in excelsis Deo. \
+Gloria in excelsis Deo. \
+]
+
+#verse(4)[
+See Him in a manger laid, \
+Whom the choirs of angels praise; \
+Mary, Joseph, lend your aid, \
+While our hearts in love we raise. \
 Gloria in excelsis Deo. \
 Gloria in excelsis Deo. \
 ]
@@ -811,12 +825,23 @@ To hear the angels sing. \
 ]
 
 #verse(2)[
+Still through the cloven skies they come, \
+With peaceful wings unfurled, \
+And still their heavenly music floats \
+O'er all the weary world; \
+Above its sad and lowly plains, \
+They bend on hovering wing, \
+And ever o'er its Babel sounds \
+The blessed angels sing. \
+]
+
+#verse(4)[
 For lo! The days are hastening on, \
 By prophets seen of old, \
 When with the ever-circling years, \
 Shall come the time foretold. \
-Peace on the earth, good will to men, \
-The Prince of Peace, their King. \
+When the new heaven and earth shall own \
+The Prince of Peace their King, \
 And the whole world send back the song, \
 Which now the angels sing. \
 ]
@@ -826,16 +851,6 @@ Holy, holy. Holy, holy. Holy, holy. Holy, holy. \
 Holy, holy. Holy, holy. Holy, holy. Holy, holy. \
 */
 
-#verse(3)[
-Peace on the earth, good will to men, \
-From heaven's all-gracious King. \
-The world in solemn stillness lay, \
-To hear the angels sing. \
-It came upon the midnight clear, \
-That glorious song of old, \
-From angels bending near the earth, \
-To touch their harps of gold. \
-]
 
 
 /*
@@ -924,7 +939,7 @@ The Babe, the Son of Mary. \
 #verse(2)[
 Why lies He in such mean estate \
 Where ox and ass are feeding? \
-Good Christian, fear, for sinners here \
+Good Christians, fear, for sinners here \
 The silent Word is pleading. \
 Nails, spear shall pierce Him through, \
 The cross be borne for me, for you. \
