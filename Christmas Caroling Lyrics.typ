@@ -392,7 +392,7 @@ And heaven, and heaven, and nature sing. \
 ]
 
 #verse(2)[
-Joy to the world, the Savior reigns, \
+Joy to the earth, the Savior reigns, \
 Let all their songs employ, \
 While fields and floods, rocks, hills and plains, \
 Repeat the sounding joy, \
@@ -812,6 +812,28 @@ To hear the angels sing. \
 ]
 
 #verse(2)[
+Still through the cloven skies they come, \
+With peaceful wings unfurled, \
+And still their heavenly music floats \
+O'er all the weary world; \
+Above its sad and lowly plains, \
+They bend on hovering wing, \
+And ever o'er its Babel sounds \
+The blessed angels sing. \
+]
+
+#verse(3)[
+And ye, beneath life's crushing load, \
+Whose forms are bending low, \
+Who toil along the climbing way \
+With painful steps and slow, \
+Look now! for glad and golden hours \
+Come swiftly on the wing. \
+O rest beside the weary road, \
+And hear the angels sing. \
+]
+
+#verse(4)[
 For lo! The days are hastening on, \
 By prophets seen of old, \
 When with the ever-circling years, \
@@ -827,16 +849,6 @@ Holy, holy. Holy, holy. Holy, holy. Holy, holy. \
 Holy, holy. Holy, holy. Holy, holy. Holy, holy. \
 */
 
-#verse(3)[
-Peace on the earth, good will to men, \
-From heaven's all-gracious King. \
-The world in solemn stillness lay, \
-To hear the angels sing. \
-It came upon the midnight clear, \
-That glorious song of old, \
-From angels bending near the earth, \
-To touch their harps of gold. \
-]
 
 
 /*
