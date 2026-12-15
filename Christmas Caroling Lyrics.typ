@@ -4,8 +4,8 @@
 // Imposed two-up on Letter, the text prints at its true size: 14pt.
 // (The old two-column Letter layout shrank to about 9pt in the booklet.)
 //
-// Each song starts on a new page unless it shares a facing spread with the
-// song before it, so nobody turns a page in the middle of a song.
+// Each song starts on a new page (Hark shares with We Wish You). Two-page
+// songs start on a left page, so nobody turns a page in the middle of a song.
 
 #let body-size = 14pt
 
@@ -331,7 +331,7 @@ Peace on earth and mercy mild, \
 God and sinners reconciled! \
 Joyful, all ye nations rise, \
 Join the triumph of the skies, \
-With Angelic host proclaim, \
+With the angelic host proclaim, \
 Christ is born in Bethlehem! \
 Hark, the herald Angels sing, \
 Glory to the newborn King! \
@@ -432,73 +432,6 @@ And wonders, wonders, of His love. \
 
 
 #pagebreak(weak: true)
-= God Rest Ye Merry Gentlemen
-// Author unknown
-// Print Song Lyrics
-// Listen on YouTube Music (Charleene Closshey)
-
-#verse(1)[
-God rest you merry, gentlemen, \
-Let nothing you dismay, \
-Remember Christ our Savior \
-Was born on Christmas Day; \
-To save us all from Satan's power \
-When we were gone astray. \
-]
-
-== Chorus
-#chorus[
-O tidings of comfort and joy, \
-Comfort and joy, \
-O tidings of comfort and joy! \
-]
-
-/*
-#verse(2)[
-In Bethlehem in Israel \
-This blessed babe was born; \
-And lay within a manger \
-Upon this blessed morn; \
-For which his mother Mary \
-Did nothing, taking scorn. \
-]
-
-(Chorus) \
-*/
-
-#verse(2)[
-From God our heavenly Father \
-A blessed angel came; \
-And unto certain shepherds \
-Brought tidings of the same; \
-How that in Bethlehem was born \
-The Son of God by name. \
-]
-
-(Chorus) \
-
-
-#verse(3)[
-Now to the Lord sing praises, \
-All you within this place, \
-And with true love and brotherhood \
-Each other now embrace; \
-The holy tide of Christmas \
-All other doth deface. \
-]
-
-(Chorus) x2\
-
-// *  *  *
-
-// Copied from: God Rest Ye Merry Gentlemen lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/GodRestYeMerryGentlemen.html>
-
-
-
-
-
-
-#pagebreak(weak: true)
 = Jingle Bells
 // By James Pierpont
 // Print Song Lyrics
@@ -561,6 +494,85 @@ Chorus \
 
 
 
+#pagebreak(weak: true)
+= God Rest Ye Merry Gentlemen
+// Author unknown
+// Print Song Lyrics
+// Listen on YouTube Music (Charleene Closshey)
+
+#verse(1)[
+God rest you merry, gentlemen, \
+Let nothing you dismay, \
+Remember Christ our Savior \
+Was born on Christmas Day; \
+To save us all from Satan's power \
+When we were gone astray. \
+]
+
+== Chorus
+#chorus[
+O tidings of comfort and joy, \
+Comfort and joy, \
+O tidings of comfort and joy! \
+]
+
+/*
+#verse(2)[
+In Bethlehem in Israel \
+This blessed babe was born; \
+And lay within a manger \
+Upon this blessed morn; \
+For which his mother Mary \
+Did nothing, taking scorn. \
+]
+
+(Chorus) \
+*/
+
+#verse(2)[
+From God our heavenly Father \
+A blessed angel came; \
+And unto certain shepherds \
+Brought tidings of the same; \
+How that in Bethlehem was born \
+The Son of God by name. \
+]
+
+(Chorus) \
+
+#pagebreak() // facing page
+#verse(3)[
+"Fear not," then said the angel, \
+"Let nothing you affright; \
+This day is born a Savior \
+Of a pure virgin bright, \
+To free all those who trust in Him \
+From Satan's power and might." \
+]
+
+(Chorus) \
+
+#verse(4)[
+Now to the Lord sing praises, \
+All you within this place, \
+And with true love and brotherhood \
+Each other now embrace; \
+The holy tide of Christmas \
+All other doth deface. \
+]
+
+(Chorus) x2\
+
+// *  *  *
+
+// Copied from: God Rest Ye Merry Gentlemen lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/GodRestYeMerryGentlemen.html>
+
+
+
+
+
+
+#pagebreak(weak: true)
 = O Little Town Of Bethlehem
 // Lyrics by Phillips Brooks, music by Lewis RednerThe First Noel
 // Author unknown
@@ -590,6 +602,7 @@ And peace to men on earth. \
 ]
 
 
+#pagebreak() // facing page
 #verse(3)[
 How silently, how silently, \
 The wondrous gift is given! \
@@ -656,6 +669,7 @@ Noel, Noel, Noel, Noel, \
 Born is the King of Israel. \
 ]
 
+#pagebreak() // facing page
 #verse(4)[
 This star drew nigh to the northwest, \
 O'er Bethlehem it took its rest; \
@@ -683,6 +697,7 @@ Born is the King of Israel. \
 
 
 
+#pagebreak(weak: true)
 = Angels We Have Heard On High
 // Author unknown
 // Print Song Lyrics
@@ -711,6 +726,15 @@ Come to Bethlehem and see \
 Him whose birth the angels sing; \
 Come, adore on bended knee \
 Christ the Lord, the newborn King. \
+Gloria in excelsis Deo. \
+Gloria in excelsis Deo. \
+]
+
+#verse(4)[
+See Him in a manger laid, \
+Whom the choirs of angels praise; \
+Mary, Joseph, lend your aid, \
+While our hearts in love we raise. \
 Gloria in excelsis Deo. \
 Gloria in excelsis Deo. \
 ]
@@ -795,6 +819,58 @@ And hippopotamuses like me too! \
 
 
 #pagebreak(weak: true)
+= What Child Is This?
+// By William Chatterton Dix, sung to the tune of "Greensleeves"
+// Print Song Lyrics
+
+#verse(1)[
+What Child is this who laid to rest, \
+On Mary's lap is sleeping? \
+Whom angels greet with anthems sweet, \
+While shepherds watch are keeping? \
+This, this is Christ the King, \
+Whom shepherds guard and angels sing: \
+Haste, haste to bring Him laud, \
+The Babe, the Son of Mary. \
+]
+
+#verse(2)[
+Why lies He in such mean estate \
+Where ox and ass are feeding? \
+Good Christians, fear, for sinners here \
+The silent Word is pleading. \
+Nails, spear shall pierce Him through, \
+The cross be borne for me, for you. \
+Hail, hail the Word made flesh, \
+The Babe, the Son of Mary. \
+]
+
+#verse(3)[
+So bring Him incense, gold, and myrrh, \
+Come, peasant, king, to own Him. \
+The King of kings salvation brings, \
+Let loving hearts enthrone Him. \
+Raise, raise a song on high, \
+The virgin sings her lullaby. \
+Joy, joy for Christ is born, \
+The Babe, the Son of Mary. \
+]
+
+// *  *  *
+
+// Copied from: What Child Is This lyrics and   music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/WhatChildIsThis.html>
+
+
+
+
+
+
+
+
+
+
+
+#pagebreak(weak: true)
 = It Came Upon A Midnight Clear
 // Lyrics by Edmund Sears, music by Richard Storrs Willis
 // Print Song Lyrics
@@ -822,6 +898,7 @@ And ever o'er its Babel sounds \
 The blessed angels sing. \
 ]
 
+#pagebreak() // facing page
 #verse(3)[
 And ye, beneath life's crushing load, \
 Whose forms are bending low, \
@@ -914,58 +991,6 @@ Which now the angels sing. \
 // *  *  *
 
 // Copied from: It Came Upon a Midnight Clear lyrics and music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/ItCameUponAMidnightClear.html>
-
-
-
-
-#pagebreak(weak: true)
-= What Child Is This?
-// By William Chatterton Dix, sung to the tune of "Greensleeves"
-// Print Song Lyrics
-
-#verse(1)[
-What Child is this who laid to rest, \
-On Mary's lap is sleeping? \
-Whom angels greet with anthems sweet, \
-While shepherds watch are keeping? \
-This, this is Christ the King, \
-Whom shepherds guard and angels sing: \
-Haste, haste to bring Him laud, \
-The Babe, the Son of Mary. \
-]
-
-#verse(2)[
-Why lies He in such mean estate \
-Where ox and ass are feeding? \
-Good Christian, fear, for sinners here \
-The silent Word is pleading. \
-Nails, spear shall pierce Him through, \
-The cross be borne for me, for you. \
-Hail, hail the Word made flesh, \
-The Babe, the Son of Mary. \
-]
-
-#verse(3)[
-So bring Him incense, gold, and myrrh, \
-Come, peasant, king, to own Him. \
-The King of kings salvation brings, \
-Let loving hearts enthrone Him. \
-Raise, raise a song on high, \
-The virgin sings her lullaby. \
-Joy, joy for Christ is born, \
-The Babe, the Son of Mary. \
-]
-
-// *  *  *
-
-// Copied from: What Child Is This lyrics and   music from AltogetherChristmas.com - <https://www.altogetherchristmas.com/music/WhatChildIsThis.html>
-
-
-
-
-
-
-
 
 
 
