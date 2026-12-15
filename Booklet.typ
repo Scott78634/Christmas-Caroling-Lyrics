@@ -9,7 +9,7 @@
 // With an older Typst, bookletimposer does the same job (use -f Letter).
 
 #let src = "Christmas Caroling Lyrics.pdf"
-#let pages = 15 // page count of the lyrics PDF; update if it changes
+#let pages = 16 // page count of the lyrics PDF; update if it changes
 #let n = calc.ceil(pages / 4) * 4 // padded with blanks to fill whole sheets
 #let pg(k) = if k <= pages { image(src, page: k, width: 5.5in) }
 
