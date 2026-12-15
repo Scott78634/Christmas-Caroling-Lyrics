@@ -340,11 +340,11 @@ Glory to the newborn King! \
 #verse(2)[
 Christ, by highest Heav'n adored, \
 Christ, the everlasting Lord! \
-In a manger, born a King, \
-While adoring Angels sing, \
-Of peace on earth, to man goodwill, \
-May their tremblings all be still, \
-Christ, on earth has come to dwell, \
+Late in time behold Him come, \
+Offspring of the Virgin's womb. \
+Veiled in flesh the Godhead see; \
+Hail th'incarnate Deity, \
+Pleased as man with men to dwell, \
 Jesus, our Emmanuel! \
 Hark, the herald Angels sing, \
 Glory to the newborn King! \
@@ -352,8 +352,8 @@ Glory to the newborn King! \
 
 #verse(3)[
 Hail the Heav'n-born Prince of peace, \
-Hail the Son of Righteousness! \
-Life and light to all, He brings, \
+Hail the Sun of Righteousness! \
+Light and life to all He brings, \
 Risen with healing in His wings! \
 Mild, He lays His glory by, \
 Born that man no more may die, \
@@ -401,6 +401,15 @@ Repeat, repeat the sounding joy. \
 ]
 
 #verse(3)[
+No more let sins and sorrows grow, \
+Nor thorns infest the ground; \
+He comes to make His blessings flow \
+Far as the curse is found, \
+Far as the curse is found, \
+Far as, far as the curse is found. \
+]
+
+#verse(4)[
 He rules the world with truth and grace, \
 And makes the nations prove, \
 The glories of His righteousness, \
@@ -409,14 +418,6 @@ And wonders of His love, \
 And wonders, wonders, of His love. \
 ]
 
-#verse(4)[
-Joy to the world, the Lord is come, \
-Let Earth receive her King, \
-Let every heart prepare Him room, \
-And heaven and nature sing, \
-And heaven and nature sing, \
-And heaven, and heaven, and nature sing. \
-]
 
 
 // *  *  *
@@ -590,7 +591,7 @@ And peace to men on earth. \
 
 
 #verse(3)[
-How silently, oh how silently, \
+How silently, how silently, \
 The wondrous gift is given! \
 So God imparts to human hearts \
 The blessings of his heaven. \
@@ -628,7 +629,7 @@ Our Lord Emmanuel! \
 // Listen on YouTube Music (Pepperdine Chamber Choir)
 
 #verse(1)[
-The first Noel, the angels did say, \
+The first Noel, the angel did say, \
 Was to certain poor shepherds in fields as they lay; \
 In fields where they lay keeping their sheep, \
 On a cold winter's night that was so deep. \
@@ -638,7 +639,7 @@ Born is the King of Israel. \
 
 
 #verse(2)[
-For all to see there was a star \
+They looked up and saw a star \
 Shining in the East, beyond them far; \
 And to the earth it gave great light, \
 And so it continued both day and night. \
@@ -815,8 +816,8 @@ For lo! The days are hastening on, \
 By prophets seen of old, \
 When with the ever-circling years, \
 Shall come the time foretold. \
-Peace on the earth, good will to men, \
-The Prince of Peace, their King. \
+When the new heaven and earth shall own \
+The Prince of Peace their King, \
 And the whole world send back the song, \
 Which now the angels sing. \
 ]
